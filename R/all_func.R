@@ -353,7 +353,7 @@ mylm <- function(formula, data) {
 #'#n <- SSN2::ssn_import(path, predpts = "preds", overwrite  = TRUE)
 #'## Imports a data.frame containing observations and covariates
 #'#clear <- readRDS(system.file("extdata/clear_obs.RDS", package = "SSNbayes"))
-#'#fit_ar <- ssnbayes(formula = y ~ SLOPE + elev + h2o_area + air_temp + sin + cos,
+#'#fit_ar <- ssnbayes(formula = temp ~ SLOPE + elev + h2o_area + air_temp + sin + cos,
 #'#                   data = clear,
 #'#                   path = path,
 #'#                   time_method = list("ar", "date"),
